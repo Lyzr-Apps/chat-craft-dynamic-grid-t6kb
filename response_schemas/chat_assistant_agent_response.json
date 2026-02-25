@@ -1,0 +1,28 @@
+{
+  "agent_name": "Chat Assistant Agent",
+  "agent_id": "699eff4e8e9b6360376a8c84",
+  "description": "Analyzes recent conversation context and generates smart reply suggestions, message completions, and conversational assistance for one-on-one messaging in SimpleChat.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "suggestions": [
+      {
+        "id": "number",
+        "text": "string",
+        "tone": "string"
+      }
+    ],
+    "context_summary": "string"
+  },
+  "example_response": {
+    "suggestions": [
+      {
+        "id": 0,
+        "text": "The smart reply suggestion text",
+        "tone": "The tone of the suggestion (casual, professional, friendly, empathetic, etc.)"
+      }
+    ],
+    "context_summary": "Brief summary of the conversation context analyzed"
+  }
+}

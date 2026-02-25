@@ -1,0 +1,19 @@
+{
+  "agents": [
+    {
+      "agent_id": "699eff4e8e9b6360376a8c84",
+      "name": "Chat Assistant Agent",
+      "node_id": "chat_assistant_agent",
+      "agent_type": "json",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  ],
+  "workflow_created": true,
+  "total_agents": 1
+}
